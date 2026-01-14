@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Mastering JavaScript for Web Development",
+    "description": "Dive deep into JavaScript with this comprehensive course, covering ES6+, async programming, and modern frameworks. Build real-world projects like a task manager and e-commerce site.",
+    "vslUrl": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1627398242454-45a1465c2479",
+    "author": "John Smith",
+    "price": 199.99,
+    "currency": "USD"
+  },
+  {
+    "title": "Python for Data Science and Machine Learning",
+    "description": "Learn Python from scratch and apply it to data analysis, visualization, and machine learning. Includes hands-on projects using Pandas, NumPy, and TensorFlow.",
+    "vslUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+    "author": "Dr. Emily Chen",
+    "price": 149.50,
+    "currency": "EUR"
+  },
+  {
+    "title": "Digital Marketing: SEO and Social Media Strategies",
+    "description": "Boost your online presence with proven SEO techniques and social media marketing strategies. Learn to optimize websites and run effective ad campaigns.",
+    "vslUrl": "https://www.youtube.com/watch?v=iXkp6Td0IUY",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8",
+    "author": "Sarah Johnson",
+    "price": 99.00,
+    "currency": "GBP"
+  },
+  {
+    "title": "UI/UX Design with Figma",
+    "description": "Create stunning user interfaces and prototypes with Figma. This course covers design principles, wireframing, and user testing for mobile and web apps.",
+    "vslUrl": "https://www.youtube.com/watch?v=FTF8HggyjrI",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "author": "Michael Torres",
+    "price": 2500.00,
+    "currency": "INR"
+  },
+  {
+    "title": "Blockchain and Cryptocurrency Fundamentals",
+    "description": "Understand blockchain technology, smart contracts, and cryptocurrencies like Bitcoin and Ethereum. Build a simple decentralized app using Solidity.",
+    "vslUrl": "https://www.youtube.com/watch?v=M576WGiDBdQ",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1624969862293-857e305be3ba",
+    "author": "David Kim",
+    "price": 299.99,
+    "currency": "CAD"
+  },
+  {
+    "title": "Full-Stack Development with MERN",
+    "description": "Become a full-stack developer with MongoDB, Express.js, React, and Node.js. Build and deploy a modern web app with authentication and APIs.",
+    "vslUrl": "https://www.youtube.com/watch?v=ngc9Z-jyOpg",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97",
+    "author": "Priya Sharma",
+    "price": 179.00,
+    "currency": "AUD"
+  }
+]
